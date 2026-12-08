@@ -39,6 +39,10 @@ The annotation files for inference were created using *TRACE/IO_processing/conve
  - **FEED THIS FILE FOR INFERENCE**
 
 
+## Trained Model
+
+The fine-tuned checkpoint (checkpoint 2000, our best result) can be downloaded from [Google Drive](https://drive.google.com/file/d/1045AuLRIzu7ogZ7U1huioryDI4W2aECt/view?usp=sharing). Pass its folder as `--model_path` in the inference command below.
+
 ## Inference
 
 - Use the below command with updated path for running the inference on given model path, our best result was on checkpoint 2000 (shared)
