@@ -41,7 +41,7 @@ The annotation files for inference were created using *TRACE/IO_processing/conve
 
 ## Trained Model
 
-The fine-tuned checkpoint (checkpoint 2000, our best result) can be downloaded from [Google Drive](https://drive.google.com/file/d/1045AuLRIzu7ogZ7U1huioryDI4W2aECt/view?usp=sharing). Pass its folder as `--model_path` in the inference command below.
+The fine-tuned checkpoint (checkpoint 2000, our best result) can be downloaded from [Google Drive](https://drive.google.com/file/d/1045AuLRIzu7ogZ7U1huioryDI4W2aECt/view). Pass its folder as `--model_path` in the inference command below.
 
 ## Inference
 
